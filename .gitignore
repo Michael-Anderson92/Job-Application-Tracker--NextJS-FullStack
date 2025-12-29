@@ -28,8 +28,6 @@ yarn-error.log*
 
 # local env files
 .env*.local
-.env
-.env.local
 .cursorignore
 
 # vercel
@@ -39,7 +37,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-.vscode
 .next
 
 HETZNER_VPS_MIGRATION_GUIDE.md
+config.bat
